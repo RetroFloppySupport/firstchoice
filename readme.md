@@ -83,7 +83,8 @@ While extracting data is nice, it would be nice to have a server-based multiuser
 ## Alternatives
 * [FirstOut](https://file-convert.com/fout.htm) -- Comercial, extract only
 * [First2html](http://first2html.sourceforge.net/) -- Open Source, extract only
-* The module first.py can as standalone to parse and write a FOL file. It is used by web program for the FOL parsing.
+* The module first.py can be used standalone to parse and write a FOL file. It is used by web program for the FOL parsing
+* The module csvtable.py can be used standalone to parse a FOL file and write an equivalent .csv file.
 
 ## License
 

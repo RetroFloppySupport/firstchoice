@@ -160,7 +160,8 @@ class DataField(textwrap.TextWrapper):
         if not self.FitOld(sl):
             sl = self.wrap(ss)
             # get rid of fake indent that takes place of field name
-            sl[0] = ' '+sl[0].lstrip()
+            if len(sl) > 0:
+                sl[0] = ' '+sl[0].lstrip()
 
         if not self._final:
             self.PadLines( sl )
@@ -1043,7 +1044,7 @@ if __name__ == '__main__': # command line
     
     # Read in databaase (FOL file already open from command line)
     try:
-        dbase_class = FOL_handler( args.In, args.Out )
+        dbase_class = FOL_handler( common.args.In, common.args.Out )
     except common.User_Error as error:
         print("Error processing file: {}".format(error))
         dbase_class = None
